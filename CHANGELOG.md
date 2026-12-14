@@ -1,8 +1,10 @@
+> Current public demo: [PadhAI](https://groq-preview--padhai-ishan.netlify.app/). Older entries retain historical deployment details.
+
 # Changelog
 
 ## Frontend connection — 2026-11-14
 
-- Connected both Netlify launch buttons to https://padhaistudy.streamlit.app/.
+- Connected both Netlify launch buttons to `https://padhaistudy.streamlit.app/` (historical).
 - Persisted the public app URL in Netlify's build configuration and redeployed.
 - Verified live uploads, indexing, search/citations, input handling, session cleanup,
   and desktop/mobile launch flows. No credentials were added to the frontend.
@@ -13,7 +15,7 @@
 - Published the source and v0.1.0 tag to GitHub at the owner's requested public visibility.
 - Added a Community Cloud entry point with CPU PyTorch deployment requirements.
 - Added a Netlify landing page, public samples, deployment guide, and 17 build tests.
-- Published the landing page at https://padhai-ishan.netlify.app.
+- Published the landing page at `https://padhai-ishan.netlify.app` (historical).
 - The landing page shows an explicit pending state until a real Streamlit app URL is set.
 - GitHub Actions passed on Python 3.11 and 3.12 for the original release and cloud entry point.
 

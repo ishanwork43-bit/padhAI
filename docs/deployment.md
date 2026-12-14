@@ -1,4 +1,8 @@
-# Streamlit Community Cloud + Netlify
+# Historical deployment: Streamlit Community Cloud + Netlify
+
+**Current public demo:** [Open PadhAI](https://groq-preview--padhai-ishan.netlify.app/).
+
+The instructions and evidence below describe the earlier November 2026 deployment, not the current demo's infrastructure. Do not use the historical endpoints as portfolio links. The legacy build still requires a Streamlit origin; the current Netlify demo is not a drop-in replacement for `APP_URL`.
 
 PadhAI's Python app runs on **Streamlit Community Cloud**. **Netlify** hosts the
 static landing page and links to that app. Netlify cannot host a persistent
@@ -97,11 +101,11 @@ Use the hosting providers' access controls if you need a restricted demo.
 
 - GitHub: [public source](https://github.com/ishanwork43-bit/padhAI) and
   [v0.1.0 release](https://github.com/ishanwork43-bit/padhAI/releases/tag/v0.1.0).
-- Netlify: **[padhai-ishan.netlify.app](https://padhai-ishan.netlify.app)**.
+- Netlify: **`padhai-ishan.netlify.app` (historical)**.
   Deployment `6af795ace4749b2373c80036` connects both launch buttons to Streamlit.
   On 2026-11-14, all seven published files matched the generated build and both
   launch buttons were verified in desktop/mobile browsers.
-- Streamlit: **[padhaistudy.streamlit.app](https://padhaistudy.streamlit.app/)**.
+- Streamlit: **`padhaistudy.streamlit.app` (historical)**.
   Verified PDF/TXT uploads, duplicate handling, real-model indexing, DBMS/cloud
   searches and source/page citations, unrelated/empty questions, and clearing
   the test session. A fresh launch had an empty notes session.

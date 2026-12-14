@@ -1,3 +1,5 @@
+> **Current public demo:** [Open PadhAI](https://groq-preview--padhai-ishan.netlify.app/). The verification record below describes earlier builds and deployments, not newly verified results for the current demo.
+
 # Final verification
 
 The portfolio MVP was checked in the supplied Linux environment with Python
@@ -110,7 +112,7 @@ Python behavior is not established by these static-page checks.
 
 
 The Netlify production deployment reached `ready` at
-https://padhai-ishan.netlify.app. Live checks confirmed HTTP 200 and matching
+`https://padhai-ishan.netlify.app` (historical). Live checks confirmed HTTP 200 and matching
 build bytes for the page, stylesheet, and sample downloads; an unknown path
 returned the custom 404. Its deployed response includes the configured headers.
 Live browser checks passed at 1440, 390, and 320 pixels, including FAQ expansion

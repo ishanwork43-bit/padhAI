@@ -6,9 +6,9 @@
 
 PadhAI is a learning MVP for searching study notes semantically, inspecting source passages and optionally generating AI answers and practice quizzes.
 
-[Project landing page](https://padhai-ishan.netlify.app) · [Study app](https://padhaistudy.streamlit.app/) · [Demo guide](docs/demo-guide.md)
+[**Open PadhAI — current demo**](https://groq-preview--padhai-ishan.netlify.app/) · [Demo guide](docs/demo-guide.md)
 
-These are the configured project links documented in the repository; live availability was not tested during this documentation update.
+This is the current public demo URL designated by the project owner. Its live functionality and correspondence with this source branch have not been independently verified.
 
 | Engineering evidence | Documented result |
 |---|---|
@@ -52,13 +52,13 @@ is **not full local AI answer generation**. Quizzes require an OpenAI API key.
 ## Hosted deployment
 
 Source: [ishanwork43-bit/padhAI](https://github.com/ishanwork43-bit/padhAI).
-The [Netlify landing page](https://padhai-ishan.netlify.app) introduces the project
-and provides public sample notes. Both **Open PadhAI** buttons open the full
-[Streamlit study app](https://padhaistudy.streamlit.app/) in a new tab.
-Uploads, embeddings, and search run on the Streamlit server. The frontend needs
-only the public app URL configured in `netlify.toml`; API keys belong in Streamlit's
-server-side Secrets settings.
-Follow the [deployment guide](docs/deployment.md) for the exact settings.
+**Current public demo:** [Open PadhAI](https://groq-preview--padhai-ishan.netlify.app/).
+
+The source on `main` also preserves an earlier Netlify landing page + Streamlit
+architecture. Its build configuration targets the legacy Streamlit application,
+not the current public demo URL. See the [historical deployment guide](docs/deployment.md)
+for that setup. The current demo's implementation and hosting configuration have
+not been verified against this branch.
 
 ## Run locally on your Mac
 
@@ -94,7 +94,7 @@ python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/w
 python -m pip install -r requirements-dev.txt
 ```
 
-## Try the keyless demo
+## Try the keyless demo from the legacy source
 
 1. In **My Notes**, upload `sample_data/dbms_notes.pdf` and
    `sample_data/cloud_computing.txt`, then click **Process selected files**.
