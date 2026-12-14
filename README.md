@@ -1,4 +1,33 @@
+![PadhAI portfolio banner](docs/portfolio-banner.svg)
+
 # PadhAI
+
+## Project overview
+
+PadhAI is a learning MVP for searching study notes semantically, inspecting source passages and optionally generating AI answers and practice quizzes.
+
+[Project landing page](https://padhai-ishan.netlify.app) · [Study app](https://padhaistudy.streamlit.app/) · [Demo guide](docs/demo-guide.md)
+
+These are the configured project links documented in the repository; live availability was not tested during this documentation update.
+
+| Engineering evidence | Documented result |
+|---|---|
+| Local automated tests | 523 passed |
+| Fixed retrieval dataset | 8 documents, 20 questions |
+| Hit@3 | 100% on 18 answerable questions |
+| Negative-query false positives | 0 of 2 |
+
+These are previously documented local results from a small learning dataset, not a fresh test run or a general accuracy guarantee. Live OpenAI generation has not been tested.
+
+[Architecture](docs/architecture.md) · [Evaluation](docs/retrieval-results.md) · [Visual overview](docs/portfolio-preview.svg)
+
+The visual overview is an architectural illustration, not an application screenshot.
+
+![Conceptual workflow — not an application screenshot](docs/portfolio-preview.svg)
+
+---
+
+## Detailed documentation
 
 **Padhai ka smarter way.** Upload your notes, find relevant passages, and test what you know.
 
